@@ -1,6 +1,6 @@
 <div align="center">
 
-# Explore in HarmonyOS Wearable
+# Explore in HarmonyOS
 
 **598 open source projects for Huawei wearable and HarmonyOS PC development.**
 
