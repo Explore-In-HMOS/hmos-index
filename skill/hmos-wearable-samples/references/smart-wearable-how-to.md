@@ -1,16 +1,16 @@
 # Smart Wearable how-to projects (ArkTS)
 
-271 projects. Each entry: what it demonstrates, the distinctive HarmonyOS kits or system modules it uses, its GitHub topics, the SDK version and the repository URL. Every entry starts with `### <repo-name>`, so search this file for a keyword, kit or topic instead of reading it top to bottom.
+280 projects. Each entry: what it demonstrates, the distinctive HarmonyOS kits or system modules it uses, its GitHub topics, the SDK version and the repository URL. Every entry starts with `### <repo-name>`, so search this file for a keyword, kit or topic instead of reading it top to bottom.
 
 ## Contents
 
-- [Sensors and Health](#sensors-and-health-sensors-and-health) (23)
-- [Location and Maps](#location-and-maps-location-and-maps) (29)
-- [Media and Audio](#media-and-audio-media-and-audio) (29)
+- [Sensors and Health](#sensors-and-health-sensors-and-health) (24)
+- [Location and Maps](#location-and-maps-location-and-maps) (30)
+- [Media and Audio](#media-and-audio-media-and-audio) (31)
 - [Connectivity and Network](#connectivity-and-network-connectivity-and-network) (33)
-- [Background and Notifications](#background-and-notifications-background-and-notifications) (16)
-- [Data and Storage](#data-and-storage-data-and-storage) (25)
-- [UI and Interaction](#ui-and-interaction-ui-and-interaction) (116)
+- [Background and Notifications](#background-and-notifications-background-and-notifications) (17)
+- [Data and Storage](#data-and-storage-data-and-storage) (27)
+- [UI and Interaction](#ui-and-interaction-ui-and-interaction) (118)
 
 ## Sensors and Health (`sensors-and-health`)
 
@@ -21,6 +21,10 @@ Kits: ArkGraphics3D, SensorServiceKit. Topics: 3d-graphics, arkgraphics3d, senso
 ### how-to-build-concurrent-lru-cache
 Concurrent sensor cache sample for HarmonyOS watches using SendableLruCache, ArkTS locks, ASON serialization and worker-based data exchange.
 Kits: SensorServiceKit. Topics: concurrency, lru-cache, sensors, serialization. URL: https://github.com/Explore-In-HMOS/how-to-build-concurrent-lru-cache
+
+### how-to-build-fused-sensor-inclinometer
+Inclinometer codelab for HarmonyOS watches fusing accelerometer and gyroscope data, with barometer compensation and battery-aware profiles.
+Kits: SensorServiceKit. Topics: accelerometer, barometer, gyroscope, inclinometer, sensor-fusion, sensor-service-kit, smartwatch. SDK: HarmonyOS SDK 6.0.1(21). URL: https://github.com/Explore-In-HMOS/how-to-build-fused-sensor-inclinometer
 
 ### how-to-build-gesture-engine
 Multimodal photo viewer codelab for HarmonyOS watches combining pinch/rotation gestures, swipe navigation, hardware buttons and accelerometer input.
@@ -172,6 +176,10 @@ Kits: LocationKit, MapKit. Topics: location-kit, map-kit, maps, polyline. SDK: H
 Background route tracking sample for HarmonyOS watches using Map Kit and Location Kit, with start/stop markers, elapsed time and distance measurement.
 Kits: ArkData, LocationKit, MapKit. Topics: background-tasks, location-kit, map-kit, route-tracking. URL: https://github.com/Explore-In-HMOS/how-to-build-trakinggo-on-harmonyos
 
+### how-to-check-location-service-status
+Location codelab for HarmonyOS watches that checks the location switch, warns when it is off and opens the watch location settings.
+Kits: LocationKit. Topics: location, location-kit, permissions, smartwatch. URL: https://github.com/Explore-In-HMOS/how-to-check-location-service-status
+
 ### how-to-convert-address-and-cluster
 Map Kit codelab for HarmonyOS watches with reverse geocoding of coordinates into addresses, POIs and AOIs plus marker cluster events.
 Kits: MapKit. Topics: map-kit, maps, marker-clustering, reverse-geocoding. SDK: HarmonyOS SDK 6.0.0(20). URL: https://github.com/Explore-In-HMOS/how-to-convert-address-and-cluster
@@ -286,6 +294,10 @@ Kits: AVSessionKit, AudioKit, ImageKit, MediaKit. Topics: audio-player, avsessio
 Off-screen snapshot codelab for HarmonyOS watches rendering an @Builder to PixelMap, saving it as JPEG and previewing it in a Scroll.
 Kits: CoreFileKit, ImageKit. Topics: component-snapshot, image-kit, pixelmap, screenshot. SDK: HarmonyOS SDK 6.1.1(24). URL: https://github.com/Explore-In-HMOS/how-to-capture-offscreen-screenshot
 
+### how-to-capture-screenshot
+Screenshot codelab for HarmonyOS watches capturing visible and off-screen components as PixelMap images with componentSnapshot.
+Kits: ImageKit. Topics: component-snapshot, image-kit, pixelmap, screenshot, smartwatch. SDK: HarmonyOS SDK 6.1.1(24). URL: https://github.com/Explore-In-HMOS/how-to-capture-screenshot
+
 ### how-to-convert-mediakit-units
 Media Kit codelab for HarmonyOS watches converting millisecond and microsecond durations to extract video frames with AVImageGenerator.
 Kits: ImageKit, LocalizationKit, MediaKit. Topics: frame-extraction, media-kit, video. URL: https://github.com/Explore-In-HMOS/how-to-convert-mediakit-units
@@ -297,6 +309,10 @@ Kits: ImageKit, ScanKit. Topics: qr-code, scan-kit. SDK: HarmonyOS SDK 5.1.0(18)
 ### how-to-handle-resource-cleanup-in-media-operations
 Media cleanup codelab for HarmonyOS watches releasing AVPlayer, AVRecorder and file descriptors in every error path with try/finally.
 Kits: AudioKit, CoreFileKit, MediaKit. Topics: avplayer, avrecorder, core-file-kit, error-handling, media-kit, resource-cleanup. URL: https://github.com/Explore-In-HMOS/how-to-handle-resource-cleanup-in-media-operations
+
+### how-to-implement-audio-routing
+Audio routing codelab for HarmonyOS watches listing speaker and Bluetooth outputs, tracking device changes and pausing on disconnect.
+Kits: AVSessionKit, AudioKit. Topics: audio, audio-kit, audio-routing, bluetooth, smartwatch. URL: https://github.com/Explore-In-HMOS/how-to-implement-audio-routing
 
 ### how-to-implement-camera-kit-on-kids-watch
 Camera Kit codelab for Huawei Kids Watch using the cameraPicker system picker to take photos without requesting camera permission.
@@ -518,6 +534,10 @@ Kits: BackgroundTasksKit, NotificationKit. Topics: background-tasks, notificatio
 Self-refreshing service widget for HarmonyOS watches with FormExtensionAbility scheduled updates, tap refresh, mock data and Preferences storage.
 Kits: ArkData, CryptoArchitectureKit, FormKit. Topics: arkdata, form-kit, widgets. URL: https://github.com/Explore-In-HMOS/how-to-implement-self-refreshing-widget
 
+### how-to-implement-widget-refresh-cycle
+Service widget codelab for HarmonyOS watches refreshing on a fixed cycle with updateDuration and one-shot setFormNextRefreshTime.
+Kits: ArkData, FormKit. Topics: form-kit, service-widget, smartwatch, widget. URL: https://github.com/Explore-In-HMOS/how-to-implement-widget-refresh-cycle
+
 ### how-to-make-bluetooth-connectivity-monitor
 Bluetooth state monitoring sample for HarmonyOS watches with ON/OFF updates, notifications and background service controls.
 Kits: BackgroundTasksKit, ConnectivityKit, NotificationKit. Topics: background-tasks, bluetooth, connectivity, notifications. URL: https://github.com/Explore-In-HMOS/how-to-make-bluetooth-connectivity-monitor
@@ -600,9 +620,17 @@ Kits: DeviceCertificateKit, LocalizationKit, UniversalKeystoreKit. Topics: devic
 Quick notes codelab for HarmonyOS watches storing files in the app sandbox with Core File Kit atomic writes, taskpool and storage monitoring.
 Kits: CoreFileKit. Topics: core-file-kit, file-storage, mvvm, sandbox, state-management-v2, taskpool. SDK: HarmonyOS SDK 5.1.0(18) or later. URL: https://github.com/Explore-In-HMOS/how-to-implement-local-file-storage
 
+### how-to-implement-pin-protection
+PIN protection codelab for HarmonyOS watches that locks app content behind the device PIN and locks again in the background.
+Kits: CryptoArchitectureKit, UserAuthenticationKit. Topics: app-lock, pin, security, smartwatch, user-authentication-kit. SDK: HarmonyOS SDK 6.1.1(24). URL: https://github.com/Explore-In-HMOS/how-to-implement-pin-protection
+
 ### how-to-implement-screenshot-prevention
 Screenshot prevention codelab for HarmonyOS watches using setWindowPrivacyMode to black out captures and recordings of sensitive screens.
 Kits: core ArkUI/Ability kits only. Topics: screenshot-prevention, security, window-privacy. SDK: HarmonyOS SDK 6.1.1(24). URL: https://github.com/Explore-In-HMOS/how-to-implement-screenshot-prevention
+
+### how-to-implement-scroll-to-load-with-rdb
+Scroll-to-load codelab for HarmonyOS watches that fetches the next page of rows from a relational database when the list reaches its end.
+Kits: ArkData. Topics: arkdata, infinite-scroll, pagination, rdb, relational-store, smartwatch. SDK: HarmonyOS SDK 6.1.1(24). URL: https://github.com/Explore-In-HMOS/how-to-implement-scroll-to-load-with-rdb
 
 ### how-to-implement-secure-storage-with-asset-store-kit
 Asset Store Kit codelab for HarmonyOS watches securely adding, updating and deleting sensitive key-value secrets such as tokens and keys.
@@ -1066,6 +1094,10 @@ Kits: ArkData. Topics: drag-and-drop, ui-components. SDK: HarmonyOS SDK 5.0.2(14
 HdsListItemCard usage examples for HarmonyOS watches, demonstrating wearable list-card component configurations in ArkTS.
 Kits: UIDesignKit. Topics: hdslistitemcard, ui-components, ui-design-kit. SDK: HarmonyOS SDK 6.0.0(20). URL: https://github.com/Explore-In-HMOS/how-to-use-HdsListItemCard
 
+### how-to-use-mcchart
+Chart codelab for HarmonyOS watches drawing a line chart with the McCharts (@mcui/mccharts) third-party library.
+Kits: core ArkUI/Ability kits only. Topics: charts, data-visualization, mccharts, ohpm, smartwatch. SDK: HarmonyOS SDK 6.1.1(24). URL: https://github.com/Explore-In-HMOS/how-to-use-mcchart
+
 ### how-to-use-performance-analysis-kit
 Performance Analysis Kit starter sample for HarmonyOS watches demonstrating device CPU inspection and performance APIs.
 Kits: core ArkUI/Ability kits only. Topics: performance-analysis, profiling, system-monitoring. SDK: HarmonyOS 5.1.0(18). URL: https://github.com/Explore-In-HMOS/how-to-use-performance-analysis-kit
@@ -1085,6 +1117,10 @@ Kits: core ArkUI/Ability kits only. Topics: canvas, notes, rich-text-editor. SDK
 ### how-to-use-ring-scalering
 Countdown timer codelab for HarmonyOS watches comparing RingProgress and ScaleRingProgress visual feedback.
 Kits: core ArkUI/Ability kits only. Topics: countdown, progress-ring. SDK: HarmonyOS SDK 5.1.0(18). URL: https://github.com/Explore-In-HMOS/how-to-use-ring-scalering
+
+### how-to-use-smart-gestures
+Smart gestures codelab for HarmonyOS watches that activates the focus controller so gestures move focus between buttons and click them.
+Kits: core ArkUI/Ability kits only. Topics: accessibility, focus, gestures, smartwatch. SDK: HarmonyOS SDK 6.1.0(23). URL: https://github.com/Explore-In-HMOS/how-to-use-smart-gestures
 
 ### how-to-use-stack
 ArkUI Stack codelab for HarmonyOS watches built as a BMI calculator with height/weight input and standard BMI category results.

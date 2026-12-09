@@ -1,6 +1,6 @@
 ---
 name: hmos-wearable-samples
-description: Find working, open source HarmonyOS wearable code samples before writing wearable code from scratch. Covers 500+ Huawei watch projects (ArkTS smart wearables and JavaScript SportWatch (Lite Wearable) apps) spanning sensors, health data, digital crown, watch faces, notifications, maps, audio, storage and UI components, plus environment setup, signing and on-device debugging. Use this skill whenever the user is building, debugging or asking about a HarmonyOS or HUAWEI WATCH app, ArkTS or ArkUI on a wearable, a SportWatch or sportwatch project, DevEco Studio, a @kit.* HarmonyOS API, or mentions HarmonyOS NEXT wearable development, even if they do not ask for a sample.
+description: Find working, open source HarmonyOS wearable code samples before writing wearable code from scratch. Covers 500+ Huawei watch projects (ArkTS smart wearables and JavaScript SportWatch (Lite Wearable) apps), plus HarmonyOS PC (2in1) desktop samples, spanning sensors, health data, digital crown, watch faces, notifications, maps, audio, storage and UI components, plus environment setup, signing and on-device debugging. Use this skill whenever the user is building, debugging or asking about a HarmonyOS or HUAWEI WATCH app, ArkTS or ArkUI on a wearable, a SportWatch or sportwatch project, a HarmonyOS PC or 2in1 desktop app, DevEco Studio, a @kit.* HarmonyOS API, or mentions HarmonyOS NEXT wearable development, even if they do not ask for a sample.
 ---
 
 # HarmonyOS Wearable Samples
@@ -9,16 +9,16 @@ Anything you build for a Huawei watch probably already exists as a working refer
 
 ## When this matters most
 
-HarmonyOS wearable development has two separate platforms that are easy to confuse, and a device setup flow that people routinely get stuck on. Getting these wrong costs hours:
+HarmonyOS wearable development has two separate platforms that are easy to confuse, and a device setup flow that people routinely get stuck on. The catalog also has a smaller set of HarmonyOS PC samples. Getting these wrong costs hours:
 
-| | Smart Wearable | SportWatch |
-|---|---|---|
-| Devices | HUAWEI WATCH 5, WATCH 4 series | WATCH GT / FIT series |
-| Language | ArkTS, `.ets` files | JavaScript, HML, CSS |
-| Module config | `module.json5` | `config.json` |
-| Repository prefix | none | `sportwatch-` |
+| | Smart Wearable | SportWatch | HarmonyOS PC |
+|---|---|---|---|
+| Devices | HUAWEI WATCH 5, WATCH 4 series | WATCH GT / FIT series | 2in1 devices such as HUAWEI MateBook |
+| Language | ArkTS, `.ets` files | JavaScript, HML, CSS | ArkTS, a few Flutter and Python samples |
+| Module config | `module.json5` | `config.json` | `module.json5` with `2in1` in `deviceTypes` |
+| Repository prefix | none | `sportwatch-` | `pc-` |
 
-Code from one platform does not run on the other. Confirm which one the user is targeting before recommending anything. If they do not know, ask which watch model they have.
+Code from one platform does not run on another. Confirm which one the user is targeting before recommending anything. If they do not know, ask which watch model or device they have.
 
 A few repositories are phone-side companion apps (Android in Kotlin, iOS in Swift) that talk to a watch through Huawei Wear Engine. Their entries say which watch project they pair with, for example `moveo-mobile` pairs with `sportwatch-moveo`. Companion apps without a listed pair are meant to be connected to the user's own watch app.
 
@@ -34,6 +34,7 @@ A few repositories are phone-side companion apps (Android in Kotlin, iOS in Swif
 | `references/smart-wearable-how-to.md` | Focused ArkTS codelabs, one API or pattern each |
 | `references/smart-wearable-apps.md` | Complete ArkTS applications |
 | `references/lite-wearable.md` | SportWatch projects in JavaScript |
+| `references/pc.md` | HarmonyOS PC (2in1) desktop projects |
 | `references/libraries-and-cross-platform.md` | Reusable ArkTS libraries, cross platform projects and phone-side companion apps |
 
 Each entry gives a description, the distinctive kits or modules it uses, its topics, the SDK version and the repository URL. Entries are grouped by domain: `ui-and-interaction`, `sensors-and-health`, `data-and-storage`, `media-and-audio`, `connectivity-and-network`, `location-and-maps`, `background-and-notifications`.

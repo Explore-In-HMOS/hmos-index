@@ -1,13 +1,13 @@
 # Libraries, cross platform and companion projects
 
-10 projects. Each entry: what it demonstrates, the distinctive HarmonyOS kits or system modules it uses, its GitHub topics, the SDK version and the repository URL. Every entry starts with `### <repo-name>`, so search this file for a keyword, kit or topic instead of reading it top to bottom.
+12 projects. Each entry: what it demonstrates, the distinctive HarmonyOS kits or system modules it uses, its GitHub topics, the SDK version and the repository URL. Every entry starts with `### <repo-name>`, so search this file for a keyword, kit or topic instead of reading it top to bottom.
 
 ## Contents
 
 - [Sensors and Health](#sensors-and-health-sensors-and-health) (2)
-- [Connectivity and Network](#connectivity-and-network-connectivity-and-network) (4)
+- [Connectivity and Network](#connectivity-and-network-connectivity-and-network) (5)
 - [Data and Storage](#data-and-storage-data-and-storage) (1)
-- [UI and Interaction](#ui-and-interaction-ui-and-interaction) (3)
+- [UI and Interaction](#ui-and-interaction-ui-and-interaction) (4)
 
 ## Sensors and Health (`sensors-and-health`)
 
@@ -24,6 +24,10 @@ Kits: not applicable (cross platform). Topics: dart, dio, flutter, health-kit, o
 ### library-phone-number-input
 ArkTS phone number input library for HarmonyOS with a searchable country code picker, formatting and validation for 200+ countries.
 Kits: LocalizationKit. Topics: input, library, localization, ohpm, phone-number, ui-components. URL: https://github.com/Explore-In-HMOS/library-phone-number-input
+
+### library-rome
+ArkTS port of the ROME library for HarmonyOS that reads, writes and converts RSS, Atom and OPML feeds, published on OHPM as oh_rome.
+Kits: NetworkKit. Topics: atom, feed-parser, library, ohpm, opml, rome, rss, xml. URL: https://github.com/Explore-In-HMOS/library-rome
 
 ### moveo-mobile
 Android companion for Moveo using Huawei Wear Engine for discovery, connection monitoring and watch-to-phone health-data exchange.
@@ -56,3 +60,7 @@ Kits: CoreFileKit. Topics: debugging, developer-tools, hilog, library, logging, 
 ### library-shimmer
 ArkTS shimmer loading library for HarmonyOS watches that sweeps a highlight across skeleton placeholders while content loads.
 Kits: core ArkUI/Ability kits only. Topics: animation, library, ohpm, shimmer, skeleton-loading, ui-components. URL: https://github.com/Explore-In-HMOS/library-shimmer
+
+### flutter-markdown-studio
+Flutter Markdown editor for HarmonyOS PC with live preview, a SQLite document library, Open with, drag and drop, autosave and shortcuts.
+Kits: not applicable (cross platform). Topics: dart, flutter, markdown, markdown-editor, sqlite. URL: https://github.com/Explore-In-HMOS/flutter-markdown-studio
