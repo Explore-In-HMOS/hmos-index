@@ -23,7 +23,7 @@ Modules: @ohos.router. Topics: fasting, hydration, sportwatch, timer. SDK: Harmo
 
 ### sportwatch-innerwave
 Activity tracking sample for Huawei SportWatch devices with live health metrics, training sessions and configurable goals in a swiper interface.
-Modules: @ohos.router, @system.app, @system.brightness, @system.device, @system.file, @system.sensor, @system.vibrator, @system.wearengine. Topics: fitness, health-tracking, sportwatch, workout-tracker. SDK: HarmonyOS SDK 5.0.0(10). URL: https://github.com/Explore-In-HMOS/sportwatch-innerwave
+Modules: @ohos.router, @system.app, @system.brightness, @system.device, @system.file, @system.sensor, @system.vibrator, @system.wearengine. Topics: fitness, health-tracking, sportwatch, wear-engine, wearengine, workout-tracker. SDK: HarmonyOS SDK 5.0.0(10). URL: https://github.com/Explore-In-HMOS/sportwatch-innerwave
 
 ### sportwatch-pace-pulse-lite
 Running tracker sample for Huawei SportWatch devices with steps, distance, heart-rate monitoring and milestone vibration feedback.
@@ -35,7 +35,7 @@ Modules: @system.file, @system.sensor. Topics: accelerometer, puzzle-game, senso
 
 ### sportwatch-zone-target
 Heart rate zone workout tracker for Huawei SportWatch devices with steps, distance, zone vibration alerts and Wear Engine phone summaries.
-Modules: @system.brightness, @system.file, @system.router, @system.sensor, @system.storage, @system.vibrator, @system.wearengine. Topics: fitness, heart-rate, heart-rate-zones, sportwatch, wear-engine, workout-tracker. SDK: HarmonyOS SDK 6.0.0(20). URL: https://github.com/Explore-In-HMOS/sportwatch-zone-target
+Modules: @system.brightness, @system.file, @system.router, @system.sensor, @system.storage, @system.vibrator, @system.wearengine. Topics: fitness, heart-rate, heart-rate-zones, sportwatch, wear-engine, wearengine, workout-tracker. SDK: HarmonyOS SDK 6.0.0(20). URL: https://github.com/Explore-In-HMOS/sportwatch-zone-target
 
 ### sportwatch-how-to-build-inclinometer
 Inclinometer codelab for Huawei SportWatch devices using accelerometer tilt readings and a canvas-rendered analog angle dial.
@@ -129,35 +129,35 @@ Modules: none imported. Topics: media-queries, responsive-layout, sportwatch. SD
 
 ### sportwatch-airlines
 Flight status and boarding-pass sample for Huawei SportWatch devices with mock flight lists, flight details and boarding screens in HML/JS.
-Modules: @ohos.router, @system.file, @system.wearengine. Topics: boarding-pass, flight-status, sportwatch, travel. SDK: Huawei SportWatch JS Framework. URL: https://github.com/Explore-In-HMOS/sportwatch-airlines
+Modules: @ohos.router, @system.file, @system.wearengine. Topics: boarding-pass, flight-status, sportwatch, travel, wear-engine, wearengine. SDK: Huawei SportWatch JS Framework. URL: https://github.com/Explore-In-HMOS/sportwatch-airlines
 
 ### sportwatch-city-taxi
 Taxi workflow sample for Huawei SportWatch devices using Wear Engine to request/cancel rides, display driver details and revisit past trips.
-Modules: @ohos.router, @system.brightness, @system.file, @system.vibrator, @system.wearengine. Topics: sportwatch, taxi, wear-engine. SDK: 5.0.0(12). URL: https://github.com/Explore-In-HMOS/sportwatch-city-taxi
+Modules: @ohos.router, @system.brightness, @system.file, @system.vibrator, @system.wearengine. Topics: sportwatch, taxi, wear-engine, wearengine. SDK: 5.0.0(12). URL: https://github.com/Explore-In-HMOS/sportwatch-city-taxi
 
 ### sportwatch-food-ticket-card
 Food-card payment workflow simulator for Huawei SportWatch devices using phone-supplied Wear Engine data, NFC/HCE, QR and numeric-code interfaces.
-Modules: @ohos.nfc.cardEmulation, @ohos.router, @system.brightness, @system.file, @system.storage, @system.vibrator, @system.wearengine. Topics: hce, nfc, qr-code, sportwatch, wear-engine. SDK: 5.1.1(19). URL: https://github.com/Explore-In-HMOS/sportwatch-food-ticket-card
+Modules: @ohos.nfc.cardEmulation, @ohos.router, @system.brightness, @system.file, @system.storage, @system.vibrator, @system.wearengine. Topics: hce, nfc, qr-code, sportwatch, wear-engine, wearengine. SDK: 5.1.1(19). URL: https://github.com/Explore-In-HMOS/sportwatch-food-ticket-card
 
 ### sportwatch-goal-pulse
 Football companion for Huawei SportWatch devices with standings, fixtures, news and favorite teams supplied through an Android phone connection.
-Modules: @ohos.router, @system.file, @system.router, @system.wearengine. Topics: android, football, p2p, sports, sportwatch. SDK: HarmonyOS SDK "4.0.0(10)". URL: https://github.com/Explore-In-HMOS/sportwatch-goal-pulse
+Modules: @ohos.router, @system.file, @system.router, @system.wearengine. Topics: android, football, p2p, sports, sportwatch, wear-engine, wearengine. SDK: HarmonyOS SDK "4.0.0(10)". URL: https://github.com/Explore-In-HMOS/sportwatch-goal-pulse
 
 ### sportwatch-moveo
 Wear Engine sample for Huawei SportWatch devices receiving health data from an Android companion and handling app wake-up pings.
-Modules: @ohos.router, @system.app, @system.file, @system.sensor, @system.wearengine. Pairs with: moveo-mobile. Topics: android, health-data, sportwatch, wear-engine. SDK: 5.0.0(12). URL: https://github.com/Explore-In-HMOS/sportwatch-moveo
+Modules: @ohos.router, @system.app, @system.file, @system.sensor, @system.wearengine. Pairs with: moveo-mobile. Topics: android, health-data, sportwatch, wear-engine, wearengine. SDK: 5.0.0(12). URL: https://github.com/Explore-In-HMOS/sportwatch-moveo
 
 ### sportwatch-music-controller
 Music remote for Huawei SportWatch devices using Wear Engine to synchronize track information and send playback commands to a mobile companion.
-Modules: @ohos.router, @system.app, @system.file, @system.router, @system.wearengine. Topics: media-controls, music-remote, sportwatch, wear-engine. SDK: Huawei Lite OS. URL: https://github.com/Explore-In-HMOS/sportwatch-music-controller
+Modules: @ohos.router, @system.app, @system.file, @system.router, @system.wearengine. Topics: media-controls, music-remote, sportwatch, wear-engine, wearengine. SDK: Huawei Lite OS. URL: https://github.com/Explore-In-HMOS/sportwatch-music-controller
 
 ### sportwatch-remote-presentation
 HML/JavaScript presentation remote for Huawei SportWatch devices sending next, previous and close commands to a presentation app via Wear Engine.
-Modules: @system.brightness, @system.wearengine. Topics: presentation-remote, remote-control, sportwatch, wear-engine. SDK: 4.0.0(10). URL: https://github.com/Explore-In-HMOS/sportwatch-remote-presentation
+Modules: @system.brightness, @system.wearengine. Topics: presentation-remote, remote-control, sportwatch, wear-engine, wearengine. SDK: 4.0.0(10). URL: https://github.com/Explore-In-HMOS/sportwatch-remote-presentation
 
 ### sportwatch-wear-engine-lite-wearable-to-mobile
 Huawei Wear Engine messaging and file-transfer sample linking Android phones and SportWatch devices, with pairing and incoming-data handling.
-Modules: @system.app, @system.brightness, @system.router, @system.wearengine. Topics: android, file-transfer, p2p, sportwatch, wear-engine. URL: https://github.com/Explore-In-HMOS/sportwatch-wear-engine-lite-wearable-to-mobile
+Modules: @system.app, @system.brightness, @system.router, @system.wearengine. Topics: android, file-transfer, p2p, sportwatch, wear-engine, wearengine. URL: https://github.com/Explore-In-HMOS/sportwatch-wear-engine-lite-wearable-to-mobile
 
 ### sportwatch-how-to-use-hce
 Host card emulation (HCE) demo for Huawei SportWatch devices showing NFC payment-style flows with @ohos.nfc.cardEmulation and local storage.

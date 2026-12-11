@@ -4,6 +4,8 @@
 
 **598 open source projects for Huawei wearable and HarmonyOS PC development.**
 
+ArkTS projects are built for HarmonyOS 5 and later, formerly known as HarmonyOS NEXT.
+
 <p>
   <img alt="Sample Apps" src="https://img.shields.io/badge/Sample%20Apps-247-0A84FF?style=for-the-badge">
   <img alt="How-To" src="https://img.shields.io/badge/How--To-339-2EA043?style=for-the-badge">
