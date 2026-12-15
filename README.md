@@ -15,7 +15,7 @@ ArkTS projects are built for HarmonyOS 5 and later, formerly known as HarmonyOS 
   <img alt="HarmonyOS PC" src="https://img.shields.io/badge/ArkTS-HarmonyOS%20PC-1F6FEB?style=for-the-badge&logo=harmonyos&logoColor=white">
 </p>
 
-**[Start here](#-start-here)** &nbsp;·&nbsp; **[Browse projects](#-projects)** &nbsp;·&nbsp; **[Setup guide](docs/GETTING_STARTED.md)** &nbsp;·&nbsp; **[Troubleshooting](docs/TROUBLESHOOTING.md)**
+**[Start here](#-start-here)** &nbsp;·&nbsp; **[Browse projects](#-projects)** &nbsp;·&nbsp; **[Catalog website](https://explore-in-hmos.github.io/)** &nbsp;·&nbsp; **[Setup guide](docs/GETTING_STARTED.md)** &nbsp;·&nbsp; **[Troubleshooting](docs/TROUBLESHOOTING.md)**
 
 </div>
 
